@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import { Routes, Route, Outlet } from 'react-router-dom'
+import { Analytics } from '@vercel/analytics/react'
 import HomePage from './pages/HomePage'
 import WishlistPage from './pages/WishlistPage'
 import TryNowPage from './pages/TryNowPage'
@@ -87,6 +88,7 @@ function App() {
           designed for learning and demonstration purposes.
         </p>
       </div>
+      <Analytics />
     </div>
   )
 }
